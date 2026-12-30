@@ -1,13 +1,3 @@
-"""
-Judica — Enterprise Legal Intelligence FastAPI Server
-======================================================
-Serves:
-  - Streaming RAG with transparent pipeline events (SSE)
-  - ChatGPT-style conversation history (SQLite)
-  - Real-time Judicial Analytics & charts from 460k+ judgments
-  - Precedent Archive Explorer API
-"""
-
 import os
 import re
 import json
