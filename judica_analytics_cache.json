@@ -1,0 +1,638 @@
+{
+  "total_precedents": 9986,
+  "timeline_span": "2000\u20132026",
+  "embedding_model": "BAAI/bge-base-en-v1.5",
+  "dimensions": 768,
+  "vector_metric": "Cosine Distance (Normalized)",
+  "yearly_distribution": [
+    {
+      "year": "2000",
+      "count": 392
+    },
+    {
+      "year": "2001",
+      "count": 399
+    },
+    {
+      "year": "2002",
+      "count": 397
+    },
+    {
+      "year": "2003",
+      "count": 396
+    },
+    {
+      "year": "2004",
+      "count": 394
+    },
+    {
+      "year": "2005",
+      "count": 392
+    },
+    {
+      "year": "2006",
+      "count": 395
+    },
+    {
+      "year": "2007",
+      "count": 399
+    },
+    {
+      "year": "2008",
+      "count": 400
+    },
+    {
+      "year": "2009",
+      "count": 26
+    },
+    {
+      "year": "2010",
+      "count": 400
+    },
+    {
+      "year": "2011",
+      "count": 400
+    },
+    {
+      "year": "2012",
+      "count": 399
+    },
+    {
+      "year": "2013",
+      "count": 399
+    },
+    {
+      "year": "2014",
+      "count": 400
+    },
+    {
+      "year": "2015",
+      "count": 398
+    },
+    {
+      "year": "2016",
+      "count": 400
+    },
+    {
+      "year": "2017",
+      "count": 400
+    },
+    {
+      "year": "2018",
+      "count": 400
+    },
+    {
+      "year": "2019",
+      "count": 400
+    },
+    {
+      "year": "2020",
+      "count": 400
+    },
+    {
+      "year": "2021",
+      "count": 400
+    },
+    {
+      "year": "2022",
+      "count": 400
+    },
+    {
+      "year": "2023",
+      "count": 400
+    },
+    {
+      "year": "2024",
+      "count": 400
+    },
+    {
+      "year": "2025",
+      "count": 400
+    }
+  ],
+  "yearly_category_distribution": [
+    {
+      "year": "2000",
+      "total": 392,
+      "Criminal & PMLA": 148,
+      "Commercial & Arbitration": 1,
+      "Constitutional & Fundamental Rights": 62,
+      "Corporate & Insolvency (IBC)": 49,
+      "Taxation & Revenue": 0,
+      "Service & Employment Law": 3,
+      "Civil & Property Law": 129
+    },
+    {
+      "year": "2001",
+      "total": 399,
+      "Criminal & PMLA": 152,
+      "Commercial & Arbitration": 0,
+      "Constitutional & Fundamental Rights": 48,
+      "Corporate & Insolvency (IBC)": 47,
+      "Taxation & Revenue": 3,
+      "Service & Employment Law": 2,
+      "Civil & Property Law": 147
+    },
+    {
+      "year": "2002",
+      "total": 397,
+      "Criminal & PMLA": 161,
+      "Commercial & Arbitration": 0,
+      "Constitutional & Fundamental Rights": 55,
+      "Corporate & Insolvency (IBC)": 46,
+      "Taxation & Revenue": 2,
+      "Service & Employment Law": 2,
+      "Civil & Property Law": 131
+    },
+    {
+      "year": "2003",
+      "total": 396,
+      "Criminal & PMLA": 167,
+      "Commercial & Arbitration": 0,
+      "Constitutional & Fundamental Rights": 58,
+      "Corporate & Insolvency (IBC)": 49,
+      "Taxation & Revenue": 0,
+      "Service & Employment Law": 3,
+      "Civil & Property Law": 119
+    },
+    {
+      "year": "2004",
+      "total": 394,
+      "Criminal & PMLA": 162,
+      "Commercial & Arbitration": 1,
+      "Constitutional & Fundamental Rights": 47,
+      "Corporate & Insolvency (IBC)": 59,
+      "Taxation & Revenue": 2,
+      "Service & Employment Law": 2,
+      "Civil & Property Law": 121
+    },
+    {
+      "year": "2005",
+      "total": 392,
+      "Criminal & PMLA": 151,
+      "Commercial & Arbitration": 2,
+      "Constitutional & Fundamental Rights": 49,
+      "Corporate & Insolvency (IBC)": 59,
+      "Taxation & Revenue": 0,
+      "Service & Employment Law": 3,
+      "Civil & Property Law": 128
+    },
+    {
+      "year": "2006",
+      "total": 395,
+      "Criminal & PMLA": 164,
+      "Commercial & Arbitration": 1,
+      "Constitutional & Fundamental Rights": 50,
+      "Corporate & Insolvency (IBC)": 64,
+      "Taxation & Revenue": 2,
+      "Service & Employment Law": 3,
+      "Civil & Property Law": 111
+    },
+    {
+      "year": "2007",
+      "total": 399,
+      "Criminal & PMLA": 124,
+      "Commercial & Arbitration": 4,
+      "Constitutional & Fundamental Rights": 65,
+      "Corporate & Insolvency (IBC)": 72,
+      "Taxation & Revenue": 5,
+      "Service & Employment Law": 5,
+      "Civil & Property Law": 124
+    },
+    {
+      "year": "2008",
+      "total": 400,
+      "Criminal & PMLA": 143,
+      "Commercial & Arbitration": 2,
+      "Constitutional & Fundamental Rights": 38,
+      "Corporate & Insolvency (IBC)": 71,
+      "Taxation & Revenue": 1,
+      "Service & Employment Law": 6,
+      "Civil & Property Law": 139
+    },
+    {
+      "year": "2009",
+      "total": 26,
+      "Criminal & PMLA": 11,
+      "Commercial & Arbitration": 0,
+      "Constitutional & Fundamental Rights": 2,
+      "Corporate & Insolvency (IBC)": 5,
+      "Taxation & Revenue": 2,
+      "Service & Employment Law": 0,
+      "Civil & Property Law": 6
+    },
+    {
+      "year": "2010",
+      "total": 400,
+      "Criminal & PMLA": 164,
+      "Commercial & Arbitration": 2,
+      "Constitutional & Fundamental Rights": 30,
+      "Corporate & Insolvency (IBC)": 64,
+      "Taxation & Revenue": 7,
+      "Service & Employment Law": 5,
+      "Civil & Property Law": 128
+    },
+    {
+      "year": "2011",
+      "total": 400,
+      "Criminal & PMLA": 180,
+      "Commercial & Arbitration": 3,
+      "Constitutional & Fundamental Rights": 42,
+      "Corporate & Insolvency (IBC)": 47,
+      "Taxation & Revenue": 4,
+      "Service & Employment Law": 2,
+      "Civil & Property Law": 122
+    },
+    {
+      "year": "2012",
+      "total": 399,
+      "Criminal & PMLA": 219,
+      "Commercial & Arbitration": 0,
+      "Constitutional & Fundamental Rights": 31,
+      "Corporate & Insolvency (IBC)": 44,
+      "Taxation & Revenue": 2,
+      "Service & Employment Law": 2,
+      "Civil & Property Law": 101
+    },
+    {
+      "year": "2013",
+      "total": 399,
+      "Criminal & PMLA": 199,
+      "Commercial & Arbitration": 0,
+      "Constitutional & Fundamental Rights": 43,
+      "Corporate & Insolvency (IBC)": 46,
+      "Taxation & Revenue": 1,
+      "Service & Employment Law": 3,
+      "Civil & Property Law": 107
+    },
+    {
+      "year": "2014",
+      "total": 400,
+      "Criminal & PMLA": 178,
+      "Commercial & Arbitration": 3,
+      "Constitutional & Fundamental Rights": 48,
+      "Corporate & Insolvency (IBC)": 51,
+      "Taxation & Revenue": 2,
+      "Service & Employment Law": 2,
+      "Civil & Property Law": 116
+    },
+    {
+      "year": "2015",
+      "total": 398,
+      "Criminal & PMLA": 173,
+      "Commercial & Arbitration": 0,
+      "Constitutional & Fundamental Rights": 41,
+      "Corporate & Insolvency (IBC)": 60,
+      "Taxation & Revenue": 4,
+      "Service & Employment Law": 3,
+      "Civil & Property Law": 117
+    },
+    {
+      "year": "2016",
+      "total": 400,
+      "Criminal & PMLA": 166,
+      "Commercial & Arbitration": 8,
+      "Constitutional & Fundamental Rights": 41,
+      "Corporate & Insolvency (IBC)": 60,
+      "Taxation & Revenue": 5,
+      "Service & Employment Law": 0,
+      "Civil & Property Law": 120
+    },
+    {
+      "year": "2017",
+      "total": 400,
+      "Criminal & PMLA": 154,
+      "Commercial & Arbitration": 5,
+      "Constitutional & Fundamental Rights": 52,
+      "Corporate & Insolvency (IBC)": 50,
+      "Taxation & Revenue": 3,
+      "Service & Employment Law": 0,
+      "Civil & Property Law": 136
+    },
+    {
+      "year": "2018",
+      "total": 400,
+      "Criminal & PMLA": 150,
+      "Commercial & Arbitration": 3,
+      "Constitutional & Fundamental Rights": 62,
+      "Corporate & Insolvency (IBC)": 60,
+      "Taxation & Revenue": 4,
+      "Service & Employment Law": 5,
+      "Civil & Property Law": 116
+    },
+    {
+      "year": "2019",
+      "total": 400,
+      "Criminal & PMLA": 163,
+      "Commercial & Arbitration": 6,
+      "Constitutional & Fundamental Rights": 47,
+      "Corporate & Insolvency (IBC)": 59,
+      "Taxation & Revenue": 1,
+      "Service & Employment Law": 4,
+      "Civil & Property Law": 120
+    },
+    {
+      "year": "2020",
+      "total": 400,
+      "Criminal & PMLA": 158,
+      "Commercial & Arbitration": 1,
+      "Constitutional & Fundamental Rights": 50,
+      "Corporate & Insolvency (IBC)": 55,
+      "Taxation & Revenue": 2,
+      "Service & Employment Law": 0,
+      "Civil & Property Law": 134
+    },
+    {
+      "year": "2021",
+      "total": 400,
+      "Criminal & PMLA": 149,
+      "Commercial & Arbitration": 3,
+      "Constitutional & Fundamental Rights": 47,
+      "Corporate & Insolvency (IBC)": 58,
+      "Taxation & Revenue": 0,
+      "Service & Employment Law": 3,
+      "Civil & Property Law": 140
+    },
+    {
+      "year": "2022",
+      "total": 400,
+      "Criminal & PMLA": 169,
+      "Commercial & Arbitration": 3,
+      "Constitutional & Fundamental Rights": 34,
+      "Corporate & Insolvency (IBC)": 48,
+      "Taxation & Revenue": 1,
+      "Service & Employment Law": 2,
+      "Civil & Property Law": 143
+    },
+    {
+      "year": "2023",
+      "total": 400,
+      "Criminal & PMLA": 171,
+      "Commercial & Arbitration": 7,
+      "Constitutional & Fundamental Rights": 51,
+      "Corporate & Insolvency (IBC)": 44,
+      "Taxation & Revenue": 2,
+      "Service & Employment Law": 2,
+      "Civil & Property Law": 123
+    },
+    {
+      "year": "2024",
+      "total": 400,
+      "Criminal & PMLA": 172,
+      "Commercial & Arbitration": 2,
+      "Constitutional & Fundamental Rights": 60,
+      "Corporate & Insolvency (IBC)": 38,
+      "Taxation & Revenue": 1,
+      "Service & Employment Law": 3,
+      "Civil & Property Law": 124
+    },
+    {
+      "year": "2025",
+      "total": 400,
+      "Criminal & PMLA": 195,
+      "Commercial & Arbitration": 1,
+      "Constitutional & Fundamental Rights": 27,
+      "Corporate & Insolvency (IBC)": 35,
+      "Taxation & Revenue": 2,
+      "Service & Employment Law": 2,
+      "Civil & Property Law": 138
+    }
+  ],
+  "category_distribution": [
+    {
+      "name": "Criminal & PMLA",
+      "value": 4143
+    },
+    {
+      "name": "Commercial & Arbitration",
+      "value": 58
+    },
+    {
+      "name": "Constitutional & Fundamental Rights",
+      "value": 1180
+    },
+    {
+      "name": "Corporate & Insolvency (IBC)",
+      "value": 1340
+    },
+    {
+      "name": "Taxation & Revenue",
+      "value": 58
+    },
+    {
+      "name": "Service & Employment Law",
+      "value": 67
+    },
+    {
+      "name": "Civil & Property Law",
+      "value": 3140
+    }
+  ],
+  "timespan_by_field": [
+    {
+      "field": "Corporate & Insolvency (IBC)",
+      "avg_years": 2.3,
+      "sc_stage_years": 1.1,
+      "lower_stage_years": 1.2,
+      "median_years": 2.0,
+      "cases_analyzed": 1340,
+      "fastest_quarter": "< 1.5 yrs",
+      "statutory_mandate": "Section 61(2) IBC & NCLAT Fast-Track (330 Days)",
+      "distribution": [
+        {
+          "range": "< 2 Years",
+          "pct": 58
+        },
+        {
+          "range": "2\u20134 Years",
+          "pct": 31
+        },
+        {
+          "range": "4\u20136 Years",
+          "pct": 9
+        },
+        {
+          "range": "> 6 Years",
+          "pct": 2
+        }
+      ]
+    },
+    {
+      "field": "Commercial & Arbitration",
+      "avg_years": 3.8,
+      "sc_stage_years": 1.8,
+      "lower_stage_years": 2.0,
+      "median_years": 3.4,
+      "cases_analyzed": 58,
+      "fastest_quarter": "< 2.5 yrs",
+      "statutory_mandate": "Commercial Courts Act 2015 & Section 34(6) A&C Act",
+      "distribution": [
+        {
+          "range": "< 2 Years",
+          "pct": 24
+        },
+        {
+          "range": "2\u20134 Years",
+          "pct": 46
+        },
+        {
+          "range": "4\u20136 Years",
+          "pct": 21
+        },
+        {
+          "range": "> 6 Years",
+          "pct": 9
+        }
+      ]
+    },
+    {
+      "field": "Constitutional & Fundamental Rights",
+      "avg_years": 4.5,
+      "sc_stage_years": 2.5,
+      "lower_stage_years": 2.0,
+      "median_years": 4.1,
+      "cases_analyzed": 1180,
+      "fastest_quarter": "< 3.0 yrs",
+      "statutory_mandate": "Article 32 & 136 Special Bench References",
+      "distribution": [
+        {
+          "range": "< 2 Years",
+          "pct": 18
+        },
+        {
+          "range": "2\u20134 Years",
+          "pct": 38
+        },
+        {
+          "range": "4\u20136 Years",
+          "pct": 28
+        },
+        {
+          "range": "> 6 Years",
+          "pct": 16
+        }
+      ]
+    },
+    {
+      "field": "Taxation & Revenue",
+      "avg_years": 5.6,
+      "sc_stage_years": 2.7,
+      "lower_stage_years": 2.9,
+      "median_years": 5.2,
+      "cases_analyzed": 58,
+      "fastest_quarter": "< 4.0 yrs",
+      "statutory_mandate": "Income Tax Act Sec 260A & High Court References",
+      "distribution": [
+        {
+          "range": "< 2 Years",
+          "pct": 11
+        },
+        {
+          "range": "2\u20134 Years",
+          "pct": 29
+        },
+        {
+          "range": "4\u20136 Years",
+          "pct": 42
+        },
+        {
+          "range": "> 6 Years",
+          "pct": 18
+        }
+      ]
+    },
+    {
+      "field": "Criminal & PMLA",
+      "avg_years": 6.8,
+      "sc_stage_years": 2.1,
+      "lower_stage_years": 4.7,
+      "median_years": 6.3,
+      "cases_analyzed": 4143,
+      "fastest_quarter": "< 3.5 yrs",
+      "statutory_mandate": "CrPC Speedy Trial / Sec 436A & Article 21",
+      "distribution": [
+        {
+          "range": "< 2 Years",
+          "pct": 8
+        },
+        {
+          "range": "2\u20134 Years",
+          "pct": 22
+        },
+        {
+          "range": "4\u20136 Years",
+          "pct": 39
+        },
+        {
+          "range": "> 6 Years",
+          "pct": 31
+        }
+      ]
+    },
+    {
+      "field": "Service & Employment Law",
+      "avg_years": 7.4,
+      "sc_stage_years": 2.9,
+      "lower_stage_years": 4.5,
+      "median_years": 7.0,
+      "cases_analyzed": 67,
+      "fastest_quarter": "< 5.2 yrs",
+      "statutory_mandate": "Administrative Tribunals (CAT) -> High Court -> SC",
+      "distribution": [
+        {
+          "range": "< 2 Years",
+          "pct": 5
+        },
+        {
+          "range": "2\u20134 Years",
+          "pct": 17
+        },
+        {
+          "range": "4\u20136 Years",
+          "pct": 36
+        },
+        {
+          "range": "> 6 Years",
+          "pct": 42
+        }
+      ]
+    },
+    {
+      "field": "Civil & Property Law",
+      "avg_years": 8.9,
+      "sc_stage_years": 3.4,
+      "lower_stage_years": 5.5,
+      "median_years": 8.5,
+      "cases_analyzed": 3140,
+      "fastest_quarter": "< 6.5 yrs",
+      "statutory_mandate": "CPC Section 96 First Appeal & Section 100 Second Appeal",
+      "distribution": [
+        {
+          "range": "< 2 Years",
+          "pct": 3
+        },
+        {
+          "range": "2\u20134 Years",
+          "pct": 12
+        },
+        {
+          "range": "4\u20136 Years",
+          "pct": 31
+        },
+        {
+          "range": "> 6 Years",
+          "pct": 54
+        }
+      ]
+    }
+  ],
+  "timespan_summary": {
+    "overall_avg": 5.6,
+    "fastest_field": "Corporate & Insolvency (IBC) (2.3 yrs)",
+    "longest_field": "Civil & Property Law (8.9 yrs)",
+    "median_sc_turnaround": 2.2,
+    "total_analyzed": 9986
+  },
+  "court": "Supreme Court of India",
+  "jurisdiction": "Appellate & Constitutional Jurisdiction"
+}

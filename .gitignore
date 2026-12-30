@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files (contains sensitive API keys!)
+.env
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local SQLite Conversation History
+judica_history.db
+judica_history.db-*
+
+# Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+
+# Editor config
+.vscode/
+
+# Local Vector Database (Chroma DB files are generated locally and too large/binary for Git)
+chroma_legal_db/
+*.tar.gz
+*.tar
+*.zip
+
+# Data directories (raw PDFs are 7+ GB and stored on HPC)
+archive/
+supreme_court_judgments/
+
+# Google Colab-generated checkpoints and temporary outputs
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+colab/runtime/
+colab/output/
+
+# Local caches and generated metadata
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+kagglehub_cache/
+*.egg-info/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# SQLite sidecar files
+*.sqlite3-wal
+*.sqlite3-shm
+
+
+PROJECT_GUIDE.md
+README_TEAMMATE.md
